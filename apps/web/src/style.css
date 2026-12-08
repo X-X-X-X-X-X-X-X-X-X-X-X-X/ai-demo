@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+}
+
+.chat-textarea {
+  field-sizing: content;
+  height: auto;
+  width: 100%;
+  min-block-size: 2.25lh;
+  max-block-size: 8lh;
+}
+
+.markdown-body {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #1e293b;
+  word-break: break-word;
+}
+
+.markdown-body > *:first-child {
+  margin-top: 0;
+}
+
+.markdown-body > *:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body p {
+  margin: 0.5rem 0;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+
+.markdown-body ul {
+  list-style-type: disc;
+}
+
+.markdown-body ol {
+  list-style-type: decimal;
+}
+
+.markdown-body li {
+  margin: 0.25rem 0;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  margin: 0.75rem 0 0.375rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.markdown-body code {
+  border-radius: 0.25rem;
+  background-color: #f1f5f9;
+  padding: 0.125rem 0.35rem;
+  font-size: 0.85em;
+  color: #0f172a;
+}
+
+.markdown-body pre {
+  margin: 0.625rem 0;
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background-color: #0f172a;
+  padding: 0.75rem 1rem;
+  color: #f8fafc;
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.markdown-body blockquote {
+  margin: 0.5rem 0;
+  border-left: 3px solid #cbd5e1;
+  padding-left: 0.75rem;
+  color: #475569;
+}
+
+.markdown-body a {
+  color: #2563eb;
+  text-decoration: underline;
+}

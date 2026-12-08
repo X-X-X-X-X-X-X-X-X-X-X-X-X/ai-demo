@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+qdrant_storage/
+.cache/
+*.log

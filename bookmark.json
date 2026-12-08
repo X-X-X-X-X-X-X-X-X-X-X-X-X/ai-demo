@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "defaultGroupId": "default",
+  "groups": [
+    {
+      "id": "default",
+      "name": "默认分组",
+      "order": 0
+    },
+    {
+      "id": "group_1796712372837_wff1",
+      "name": "离线知识库入库链路",
+      "order": 1
+    },
+    {
+      "id": "group_1796712372846_w37d",
+      "name": "在线对话与工具调用链路",
+      "order": 2
+    }
+  ],
+  "bookmarks": [
+    {
+      "id": "bm_1796712379257_31jc",
+      "groupId": "group_1796712372837_wff1",
+      "name": "1. 解析 FAQ Markdown 切片",
+      "filePath": "apps/server/src/scripts/ingest.ts",
+      "line": 21,
+      "commit": "",
+      "lineHash": "fc535b578c5fe0fe",
+      "order": 0,
+      "createdAt": 1796712379257
+    },
+    {
+      "id": "bm_1796712379318_6vnv",
+      "groupId": "group_1796712372837_wff1",
+      "name": "2. 本地 Embedding 模型单例加载",
+      "filePath": "apps/server/src/vector/embedding.ts",
+      "line": 30,
+      "commit": "",
+      "lineHash": "6f010498b330c85b",
+      "order": 1,
+      "createdAt": 1796712379318
+    },
+    {
+      "id": "bm_1796712379370_vpxc",
+      "groupId": "group_1796712372837_wff1",
+      "name": "3. 文档与 Query 差异化向量化 (BGE 前缀)",
+      "filePath": "apps/server/src/vector/embedding.ts",
+      "line": 74,
+      "commit": "",
+      "lineHash": "fcd5ca840df460e0",
+      "order": 2,
+      "createdAt": 1796712379370
+    },
+    {
+      "id": "bm_1796712379415_g4gs",
+      "groupId": "group_1796712372837_wff1",
+      "name": "4. 重建 Qdrant 集合并批量写入切片",
+      "filePath": "apps/server/src/scripts/ingest.ts",
+      "line": 70,
+      "commit": "",
+      "lineHash": "6544e531e98842ab",
+      "order": 3,
+      "createdAt": 1796712379415
+    },
+    {
+      "id": "bm_1796712386230_abfl",
+      "groupId": "group_1796712372846_w37d",
+      "name": "1. 前端发送消息并消费 SSE 回调",
+      "filePath": "apps/web/src/components/ChatWindow.vue",
+      "line": 79,
+      "commit": "",
+      "lineHash": "6530e54ff24b6180",
+      "order": 0,
+      "createdAt": 1796712386230
+    },
+    {
+      "id": "bm_1796712386275_qrhj",
+      "groupId": "group_1796712372846_w37d",
+      "name": "2. 前端 fetch 流式解析 SSE 事件",
+      "filePath": "apps/web/src/utils/sse.ts",
+      "line": 73,
+      "commit": "",
+      "lineHash": "5e6a5636876ab769",
+      "order": 1,
+      "createdAt": 1796712386275
+    },
+    {
+      "id": "bm_1796712386320_j0u8",
+      "groupId": "group_1796712372846_w37d",
+      "name": "3. 后端 /api/chat 入口与 SSE 通道",
+      "filePath": "apps/server/src/index.ts",
+      "line": 44,
+      "commit": "",
+      "lineHash": "0450735eee28982a",
+      "order": 2,
+      "createdAt": 1796712386320
+    },
+    {
+      "id": "bm_1796712386371_gpap",
+      "groupId": "group_1796712372846_w37d",
+      "name": "4. Agent Loop 多步调度与流式 Tool Call 拼接",
+      "filePath": "apps/server/src/llm/agent.ts",
+      "line": 50,
+      "commit": "",
+      "lineHash": "ffe3221952ff8704",
+      "order": 3,
+      "createdAt": 1796712386371
+    },
+    {
+      "id": "bm_1796712386421_l75k",
+      "groupId": "group_1796712372846_w37d",
+      "name": "5. 执行 search_knowledge_base 并回灌上下文",
+      "filePath": "apps/server/src/llm/agent.ts",
+      "line": 161,
+      "commit": "",
+      "lineHash": "9b846e0d106f4aff",
+      "order": 4,
+      "createdAt": 1796712386421
+    },
+    {
+      "id": "bm_1796712386471_1nh6",
+      "groupId": "group_1796712372846_w37d",
+      "name": "6. Qdrant 向量检索与阈值过滤",
+      "filePath": "apps/server/src/vector/qdrant.ts",
+      "line": 94,
+      "commit": "",
+      "lineHash": "5b8a689db3204f45",
+      "order": 5,
+      "createdAt": 1796712386471
+    },
+    {
+      "id": "bm_1796712386516_qoh6",
+      "groupId": "group_1796712372846_w37d",
+      "name": "7. 执行 present_options 下发选项并交还控制权",
+      "filePath": "apps/server/src/llm/agent.ts",
+      "line": 192,
+      "commit": "",
+      "lineHash": "74f2d1a64c759509",
+      "order": 6,
+      "createdAt": 1796712386516
+    },
+    {
+      "id": "bm_1796712386562_jdyk",
+      "groupId": "group_1796712372846_w37d",
+      "name": "8. 前端选项卡片单选/多选交互",
+      "filePath": "apps/web/src/components/OptionCard.vue",
+      "line": 24,
+      "commit": "",
+      "lineHash": "f262f26893596350",
+      "order": 7,
+      "createdAt": 1796712386562
+    },
+    {
+      "id": "bm_1796712386607_92cr",
+      "groupId": "group_1796712372846_w37d",
+      "name": "9. 锁定选项卡片并回传触发下一轮对话",
+      "filePath": "apps/web/src/components/ChatWindow.vue",
+      "line": 196,
+      "commit": "",
+      "lineHash": "f8226614c67f2586",
+      "order": 8,
+      "createdAt": 1796712386607
+    }
+  ]
+}

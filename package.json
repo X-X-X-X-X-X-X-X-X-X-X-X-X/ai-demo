@@ -1,0 +1,14 @@
+{
+  "name": "ai-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "qdrant:up": "docker compose up -d",
+    "qdrant:down": "docker compose down",
+    "ingest": "pnpm --filter @ai-demo/server ingest",
+    "dev:server": "pnpm --filter @ai-demo/server dev",
+    "dev:web": "pnpm --filter @ai-demo/web dev",
+    "dev": "pnpm --parallel --filter @ai-demo/server --filter @ai-demo/web dev",
+    "build": "pnpm -r build"
+  }
+}
