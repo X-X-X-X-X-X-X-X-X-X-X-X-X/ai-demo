@@ -38,6 +38,8 @@ function dispatchSseBlock(rawBlock: string, callbacks: StreamChatCallbacks): voi
     return;
   }
 
+  console.debug("[SSE]", eventName, parsed);
+
   switch (eventName) {
     case "tool_status":
       callbacks.onToolStatus(parsed as unknown as ToolStatusEvent);
